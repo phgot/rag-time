@@ -1,4 +1,4 @@
-# RAG Time: Ultimate Guide to Mastering RAG
+# RAG Time: Ultimate Guide to Mastering RAG - local fork
 
 ![RAG Time Banner](./images/agenda-content.png)
 
